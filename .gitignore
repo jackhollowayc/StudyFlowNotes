@@ -1,0 +1,18 @@
+## Binary/reserved files
+.DS_Store
+Thumbs.db
+
+## Build artifacts & temporary data
+node_modules/
+dist/
+build/
+tmp/
+env/
+.env
+logs/
+*.log
+
+## Project notes and tooling
+AGENTS.md
+.idea/
+.vscode/
