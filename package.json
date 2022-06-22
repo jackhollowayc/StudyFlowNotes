@@ -1,0 +1,21 @@
+{
+  "name": "studyflow-notes",
+  "version": "0.1.0",
+  "description": "An after-hours study tracker that mirrors how I log sessions and learnings.",
+  "type": "module",
+  "scripts": {
+    "lint": "echo \"lint placeholder\"",
+    "build": "echo \"build placeholder\"",
+    "summarize": "node scripts/generate-summary.js"
+  },
+  "keywords": [
+    "study",
+    "productivity",
+    "notes"
+  ],
+  "author": "jackhollowayc",
+  "license": "MIT",
+  "devDependencies": {
+    "chalk": "^5.0.0"
+  }
+}
