@@ -1,0 +1,14 @@
+{
+  "defaultSubject": "journaling",
+  "timezone": "America/Los_Angeles",
+  "export": {
+    "format": "markdown",
+    "path": "./exports/study-flow.md",
+    "includeMood": true
+  },
+  "tags": ["evening-session", "follow-up", "highlight"],
+  "slack": {
+    "notify": false,
+    "channel": "#studyflow"
+  }
+}
